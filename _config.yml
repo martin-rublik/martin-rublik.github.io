@@ -40,7 +40,7 @@ plugins:
   - jekyll-sitemap  
 
 minima:
-  skin: dark
+  skin: auto
   social_links: 
     - { platform: bluesky,  user_url: "https://bsky.app/profile/martin-rublik.bsky.social" }
     - { platform: linkedin,  user_url: "https://www.linkedin.com/in/mrublik/" }

@@ -7,6 +7,24 @@
   gtag('js', new Date());
   gtag('config', 'G-9JB9WVNM7V');
 </script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs';
+
+const isDark = window.matchMedia(
+  '(prefers-color-scheme: dark)'
+).matches;
+
+console.log('System dark mode:', isDark);
+
+mermaid.initialize({
+  startOnLoad: true,
+  theme: isDark ? 'redux-dark-color' : 'redux-color',
+  look: isDark ? 'neo-dark' : 'neo'
+});
+
+console.log('Mermaid theme:', mermaid.mermaidAPI.getConfig().theme);
+</script>
+
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<link rel="apple-touch-icon" sizes="180x180" href="/assets/pictures/favicon/apple-touch-icon.png">
